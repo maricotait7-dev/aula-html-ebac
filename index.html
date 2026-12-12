@@ -1,54 +1,146 @@
-<html lang="en">
 
+<!DOCTYPE html>
+<html lang="pt">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aula HTML</title>
+    <title>Masterclass | Música & Tecnologia</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 
-<!-- mostrar no final -->
-<style>
-    .titulo {
-        color: #ffc400;
-    }
-</style>
+<body>
 
-<body id="wrap">
-    <div class="header">
-        <header>
-            <h1 class="titulo">Meu primeiro HTML</h1>
-            <img src="./img/logo.png" alt="Logo Ebac">
-            <nav>
-                <ul>
-                    <li class="menu-um"><a href="http://google.com" target="blank">Menu 1</a></li>
-                    <li id="menu-dois"><a href="http://linkedin.com">Menu 2</a></li>
-                    <li><a href="http://instagram.com">Menu 3</a></li>
-                </ul>
-            </nav>
-        </header>
-    </div>
-    <h2>Subtítulo</h2>
-    <p>Bem vindo ao nosso site</p>
-    <div>
-        <img src="https://www.superprof.com.br/blog/wp-content/uploads/2017/01/efeitos-da-guitarra.jpg"
-            alt="Imagem de uma pessoa tocando uma guitarra vermelha">
-    </div>
+    <!-- MENU PRINCIPAL -->
+    <header>
+        <nav class="menu">
+            <h1 class="logo">MUSIC<span>TECH</span></h1>
 
-    <div id="form">
-        <h2>Preencha o formulário abaixo</h2>
-        <form action="https://ebaconline.com.br/blog">
-            <label for="nome">Digite seu nome:</label>
-            <input type="text" name="nome" id="nome">
-            <label for="email">Digite seu email:</label>
-            <input type="email" name="email" id="email">
-            <label for="email">Quer receber conteúdos da EBAC?</label>
-            <input type="radio" name="opcao" value="nao" id="like">Não
-            <input type="radio" name="opcao" value="sim" id="like">Sim
-            <input type="submit" value="Enviar" class="btn-enviar">
-        </form>
-    </div>
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#instrumentos">Instrumentos</a></li>
+                <li><a href="#masterclass">Masterclass</a></li>
+                <li><a href="#contactos">Contactos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- DESTAQUE PRINCIPAL -->
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <p class="subtitulo">INOVAÇÃO • CRIATIVIDADE • SOM</p>
+
+            <h2>O FUTURO DA MÚSICA COMEÇA AQUI</h2>
+
+            <p>
+                Descobre como a música e a tecnologia se unem
+                para criar novas experiências sonoras.
+            </p>
+
+            <a href="#masterclass" class="botao">
+                DESCOBRE A MASTERCLASS
+            </a>
+        </div>
+    </section>
+
+    <!-- INTRODUÇÃO -->
+    <section class="introducao">
+        <h2>Onde a música encontra a tecnologia</h2>
+
+        <p>
+            A música está em constante evolução.
+            Dos instrumentos tradicionais à produção musical digital,
+            a tecnologia abriu um universo de possibilidades
+            para músicos, produtores e apaixonados pelo som.
+        </p>
+    </section>
+
+    <!-- INSTRUMENTOS -->
+    <section class="instrumentos" id="instrumentos">
+        <h2>Instrumentos que dão vida à música</h2>
+
+        <p class="descricao">
+            Explora diferentes instrumentos e descobre
+            as possibilidades da criação musical.
+        </p>
+
+        <div class="galeria">
+
+            <div class="card">
+                <img src="img/guitarra.jpg" alt="Guitarra elétrica">
+                <h3>Guitarra</h3>
+                <p>Expressividade, ritmo e criatividade.</p>
+            </div>
+
+            <div class="card">
+                <img src="img/piano.jpg" alt="Piano">
+                <h3>Piano</h3>
+                <p>Harmonia e emoção em cada tecla.</p>
+            </div>
+
+            <div class="card">
+                <img src="img/bateria.jpg" alt="Bateria">
+                <h3>Bateria</h3>
+                <p>O ritmo que dá energia à música.</p>
+            </div>
+
+            <div class="card">
+                <img src="img/sintetizador.jpg" alt="Sintetizador">
+                <h3>Sintetizador</h3>
+                <p>Novos sons através da tecnologia.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- MÚSICA E TECNOLOGIA -->
+    <section class="tecnologia">
+        <h2>Música + Tecnologia</h2>
+
+        <p>
+            Da inteligência artificial à produção musical digital,
+            descobre como as ferramentas tecnológicas estão
+            a transformar a forma como criamos, gravamos
+            e partilhamos música.
+        </p>
+
+        <div class="temas">
+            <div>
+                <h3>Produção Digital</h3>
+                <p>Criação e edição de música com ferramentas digitais.</p>
+            </div>
+
+            <div>
+                <h3>Inteligência Artificial</h3>
+                <p>Novas possibilidades para a criatividade musical.</p>
+            </div>
+
+            <div>
+                <h3>Som e Inovação</h3>
+                <p>Exploração de instrumentos e experiências sonoras.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- MASTERCLASS -->
+    <section class="masterclass" id="masterclass">
+        <h2>Vem fazer parte desta experiência!</h2>
+
+        <p>
+            Uma Masterclass dedicada a todos os que acreditam
+            que a música e a tecnologia podem criar algo extraordinário.
+        </p>
+
+        <a href="mailto:info@musictech.pt" class="botao">
+            SABER MAIS
+        </a>
+    </section>
+
+    <!-- RODAPÉ -->
+    <footer id="contactos">
+        <h3>MUSIC TECH</h3>
+        <p>Música, criatividade e inovação.</p>
+        <p>© 2026 Masterclass Música & Tecnologia</p>
+    </footer>
+
 </body>
-
 </html>
